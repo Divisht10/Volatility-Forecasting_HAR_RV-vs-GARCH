@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+arch          # GARCH family
+lightgbm      # optional: falls back to sklearn HistGradientBoosting if absent
+yfinance      # only needed for --real
